@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title> CSS Transitions and Animations</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5fa;
+            padding: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        h2 {
+            color: darkgreen;
+        }
+
+        .button {
+            background-color: blue;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .button:hover {
+            background-color: green;
+        }
+
+        .animation-box {
+            width: 100px;
+            height: 100px;
+            background-color: orange;
+            margin: 40px;
+            animation: rotate 2s linear infinite;
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .section {
+            background-color: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Transitions and Animations</h1>
+
+    <div class="section">
+
+        <h2>1. CSS Transition</h2>
+
+        <p>
+            Move the mouse over the button to see
+            the background color change smoothly.
+        </p>
+
+        <button class="button">Hover Over Me</button>
+
+    </div>
+
+    <div class="section">
+
+        <h2>2. CSS Animation</h2>
+
+        <p>
+            The following box rotates continuously
+            using CSS keyframes.
+        </p>
+
+        <div class="animation-box"></div>
+
+    </div>
+
+</body>
+</html>
