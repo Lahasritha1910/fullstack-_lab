@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lab 4 - Navigation Bar</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f5fa;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        nav {
+            background-color: darkblue;
+            padding: 10px;
+        }
+
+        ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        li {
+            display: inline-block;
+            padding: 12px 25px;
+        }
+
+        a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        li:hover {
+            background-color: royalblue;
+        }
+
+        .content {
+            padding: 25px;
+            text-align: center;
+        }
+
+        p {
+            color: #444;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 600px) {
+
+            li {
+                display: block;
+                padding: 12px;
+            }
+
+            ul {
+                text-align: center;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Responsive Navigation Bar</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="content">
+
+        <h2 id="home">Welcome to Our Website</h2>
+
+        <p>
+            A navigation bar helps users move between different
+            sections of a website easily.
+        </p>
+
+        <h2 id="about">About Us</h2>
+
+        <p>
+            We create simple and attractive webpages using
+            HTML and CSS.
+        </p>
+
+        <h2 id="services">Our Services</h2>
+
+        <p>
+            We provide web design, website development and
+            responsive layouts.
+        </p>
+
+        <h2 id="gallery">Gallery</h2>
+
+        <p>
+            Explore different designs and creative webpage layouts.
+        </p>
+
+        <h2 id="contact">Contact Us</h2>
+
+        <p>
+            Thank you for visiting our website.
+        </p>
+
+    </div>
+
+</body>
+</html>
+
