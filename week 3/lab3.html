@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lab 3 - Advanced Positioning and Float</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f5fa;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+        }
+
+        h2 {
+            color: darkblue;
+        }
+
+        .section {
+            padding: 20px;
+        }
+
+        .box {
+            width: 150px;
+            padding: 20px;
+            margin: 15px;
+            text-align: center;
+            display: inline-block;
+            background-color: lightblue;
+            border: 2px solid blue;
+        }
+
+        .static-box {
+            position: static;
+        }
+
+        .relative-box {
+            position: relative;
+            top: 15px;
+            left: 20px;
+            background-color: lightgreen;
+        }
+
+        .absolute-box {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background-color: lightpink;
+        }
+
+        .fixed-box {
+            position: fixed;
+            bottom: 15px;
+            right: 15px;
+            background-color: orange;
+            padding: 12px;
+            border: 2px solid brown;
+        }
+
+        .sticky-demo {
+            position: sticky;
+            top: 65px;
+            background-color: lightyellow;
+            padding: 12px;
+            border: 2px solid orange;
+        }
+
+        .float-image {
+            float: left;
+            width: 180px;
+            height: 130px;
+            margin: 10px 20px 10px 0;
+            border: 3px solid blue;
+        }
+
+        .float-section {
+            overflow: auto;
+            padding: 20px;
+            background-color: white;
+            margin: 20px;
+        }
+
+        .layout {
+            position: relative;
+            min-height: 220px;
+            margin: 20px;
+            padding: 20px;
+            background-color: white;
+            border: 2px solid gray;
+        }
+
+        .sidebar {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            width: 150px;
+            height: 170px;
+            background-color: lightblue;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .content {
+            margin-left: 190px;
+            padding: 15px;
+            background-color: lightgreen;
+            min-height: 140px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Advanced Positioning and Float</h1>
+        <p>CSS Layout Techniques</p>
+    </header>
+
+    <div class="section">
+
+        <h2>1. CSS Position Properties</h2>
+
+        <div class="box static-box">
+            Static Position
+        </div>
+
+        <div class="box relative-box">
+            Relative Position
+        </div>
+
+        <div class="sticky-demo">
+            Sticky Position - Scroll to observe
+        </div>
+
+        <p>Static follows the normal document flow. Relative moves an element from its original position.</p>
+
+        <p>Absolute positions an element relative to its positioned parent. Fixed stays in the same place on the screen.</p>
+
+        <div class="fixed-box">
+            Fixed Position
+        </div>
+
+        <div style="position: relative; height: 100px; background-color: #eeeeee; padding: 10px;">
+            <p>Positioned Parent</p>
+            <div class="box absolute-box">
+                Absolute Position
+            </div>
+        </div>
+
+        <h2>2. Float an Image</h2>
+
+        <div class="float-section">
+
+            <img class="float-image"
+                 src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=400"
+                 alt="Beautiful nature">
+
+            <p>
+                Nature is an important part of our environment.
+                It includes trees, mountains, rivers, plants and animals.
+                Nature provides fresh air, water and resources that are
+                essential for life. We should protect nature by planting
+                trees and keeping our surroundings clean.
+            </p>
+
+        </div>
+
+        <h2>3. Two-Column Layout</h2>
+
+        <div class="layout">
+
+            <div class="sidebar">
+                <h3>Sidebar</h3>
+                <p>Home</p>
+                <p>About</p>
+                <p>Services</p>
+            </div>
+
+            <div class="content">
+                <h3>Main Content</h3>
+                <p>
+                    This is the fluid content area. It is placed beside
+                    the sidebar using margin-left. The sidebar uses
+                    absolute positioning inside a relative parent.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
