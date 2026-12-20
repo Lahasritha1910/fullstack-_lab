@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lab 1 - CSS Selectors</title>
+
+    <style>
+        p {
+            color: blue;
+        }
+
+        #container {
+            background-color: lightgray;
+            border: 2px solid black;
+            padding: 15px;
+        }
+
+        .special {
+            color: green;
+            font-weight: bold;
+        }
+
+        a[href*="http"] {
+            color: rgb(216, 35, 216);
+        }
+
+        a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        p::first-letter {
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        li:nth-child(even) {
+            background-color: rgb(190, 230, 190);
+        }
+
+        h2::before {
+            content: "✦ ";
+            color: rgba(18, 124, 224, 0.726);
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Artificial Intelligence and Its Applications</h1>
+
+    <p>Artificial Intelligence is changing the way we live and work.</p>
+
+    <p>It helps machines perform tasks that normally require human intelligence.</p>
+
+    <div id="container">
+
+        <h2>Applications of Artificial Intelligence</h2>
+
+        <ul>
+            <li class="special">Healthcare - Assisting doctors in diagnosis</li>
+            <li>Education - Supporting personalized learning</li>
+            <li class="special">Transportation - Improving navigation systems</li>
+            <li>Banking - Detecting unusual transactions</li>
+            <li>Communication - Powering virtual assistants</li>
+            <li>Entertainment - Recommending movies and music</li>
+        </ul>
+
+        <h2>Benefits of Artificial Intelligence</h2>
+
+        <ul>
+            <li class="special">Reduces repetitive work</li>
+            <li>Improves efficiency</li>
+            <li class="special">Helps in faster decision-making</li>
+            <li>Supports problem-solving</li>
+        </ul>
+
+        <h2>Explore More</h2>
+
+        <a href="https://www.google.com">Google</a>
+
+        <br><br>
+
+        <a href="https://www.wikipedia.org">Wikipedia</a>
+
+    </div>
+
+</body>
+</html>
